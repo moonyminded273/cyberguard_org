@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberGuard Services</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <!-- Animate.css -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #f4f7fa;
+            color: #1a1a1a;
+        }
+        /* Header */
+        .page-header{
+            background: linear-gradient(rgba(10,37,64,0.85),rgba(10,37,64,0.85)),
+                        url("https://images.unsplash.com/photo-1550751827-4bd374c3f58b");
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 120px 0;
+            text-align: center;
+        }
+        .page-header h1{
+            font-weight: 700;
+            font-size: 3rem;
+        }
+        .page-header p{
+            font-size: 1.25rem;
+            font-weight: 500;
+        }
+        /* Services Section */
+        .services h2{
+            font-weight: 700;
+            margin-bottom: 50px;
+            color: #0d47a1;
+        }
+        .service-card{
+            background: #ffffff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            height: 100%;
+            text-align: center;
+        }
+        .service-card:hover{
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        .service-card img{
+            width: 80px;
+            margin-bottom: 20px;
+            transition: transform 0.3s;
+        }
+        .service-card:hover img{
+            transform: scale(1.1);
+        }
+        .service-card h3{
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #0d47a1;
+        }
+        .service-card p{
+            font-size: 1rem;
+            color: #555555;
+        }
+        .service-card a{
+            margin-top: 15px;
+        }
+        /* Banner Image */
+        .banner img{
+            max-width: 900px;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+        /* Buttons */
+        .btn-primary{
+            background: linear-gradient(135deg,#0d47a1,#3b82f6);
+            border: none;
+            font-weight: 600;
+        }
+        .btn-primary:hover{
+            background: linear-gradient(135deg,#0b3a8a,#2565d4);
+        }
+        /* Footer */
+        footer{
+            background:#0d1a2a;
+            color:#ffffff;
+            padding:50px 0 20px;
+        }
+        footer a{
+            color:#ffffff;
+            text-decoration:none;
+        }
+        footer a:hover{
+            text-decoration:underline;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1 class="animate__animated animate__fadeInDown">CyberGuard Services</h1>
+            <p class="animate__animated animate__fadeInUp">Professional cybersecurity solutions for your business</p>
+        </div>
+    </header>
+
+    <!-- Banner Image -->
+    <section class="banner py-5 text-center">
+        <div class="container">
+            <img src="https://d2nzy1qhita6w.cloudfront.net/media/magefan_blog/c/y/cybersecurity-certifications.jpg" alt="Cybersecurity banner" class="img-fluid animate__animated animate__fadeIn">
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services py-5">
+        <div class="container text-center">
+            <h2 class="animate__animated animate__fadeInUp">Our Services</h2>
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <div class="service-card animate__animated animate__fadeInUp">
+                        <img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png" alt="Cybersecurity Assessment">
+                        <h3>Cybersecurity Assessment</h3>
+                        <p>Identify vulnerabilities in your systems and networks with our professional security assessments.</p>
+                        <a href="contact.html" class="btn btn-primary">Request Service</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-card animate__animated animate__fadeInUp animate__delay-1s">
+                        <img src="https://cdn-icons-png.flaticon.com/512/2092/2092663.png" alt="Network Protection">
+                        <h3>Network Protection</h3>
+                        <p>Secure your infrastructure and prevent unauthorized access using advanced monitoring and protection tools.</p>
+                        <a href="contact.html" class="btn btn-primary">Request Service</a>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="service-card animate__animated animate__fadeInUp animate__delay-2s">
+                        <img src="https://cdn-icons-png.flaticon.com/512/8631/8631502.png" alt="Security Training">
+                        <h3>Security Training</h3>
+                        <p>Educate your employees to detect phishing attacks, malware threats, and other cybersecurity risks.</p>
+                        <a href="contact.html" class="btn btn-primary">Request Service</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5>CyberGuard</h5>
+                    <p>Leading cybersecurity services protecting enterprises worldwide.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6>Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h6>Contact Info</h6>
+                    <p>📞 +91 98765 43210</p>
+                    <p>✉️ info@cyberguard.com</p>
+                    <p>📍 Thiruvananthapuram, Kerala</p>
+                </div>
+            </div>
+            <hr>
+            <div class="text-center">
+                &copy; 2026 CyberGuard Services. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

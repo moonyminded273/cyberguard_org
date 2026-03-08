@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberGuard | Home</title>
+
+<style>
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f4f6f9;
+color:#333;
+}
+
+/* NAVBAR */
+
+header{
+background:#0a1f44;
+color:white;
+padding:15px 0;
+}
+
+nav{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+nav h2{
+margin:0;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+margin:0;
+padding:0;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00c6ff;
+}
+
+/* HERO SECTION */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+background:linear-gradient(to right,#0a1f44,#123a7a);
+color:white;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#00c6ff;
+color:white;
+text-decoration:none;
+border-radius:5px;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#009ed1;
+transform:scale(1.05);
+}
+
+/* SERVICES */
+
+.services{
+padding:60px 20px;
+text-align:center;
+}
+
+.services h2{
+margin-bottom:40px;
+}
+
+.service-container{
+display:flex;
+justify-content:center;
+gap:30px;
+flex-wrap:wrap;
+}
+
+.service-card{
+background:white;
+padding:25px;
+width:260px;
+border-radius:8px;
+box-shadow:0 4px 12px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.service-card:hover{
+transform:translateY(-6px);
+box-shadow:0 8px 20px rgba(0,0,0,0.15);
+}
+
+.service-card img{
+width:60px;
+margin-bottom:10px;
+}
+
+.service-card h3{
+margin-top:10px;
+}
+
+.service-card p{
+font-size:15px;
+line-height:1.6;
+}
+
+/* ABOUT */
+
+.about{
+background:#ffffff;
+padding:60px 20px;
+text-align:center;
+}
+
+.about p{
+max-width:750px;
+margin:auto;
+line-height:1.7;
+}
+
+/* FOOTER */
+
+footer{
+background:#0a1f44;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:40px;
+}
+
+/* FADE ANIMATION */
+
+.fade-in{
+opacity:0;
+transform:translateY(20px);
+animation:fadeIn 1s forwards;
+}
+
+@keyframes fadeIn{
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+
+<h2>CyberGuard</h2>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="about.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+</header>
+
+<section class="hero fade-in">
+
+<h1>CyberGuard Security Org</h1>
+
+<p>
+Provides professional cybersecurity services to protect
+businesses and individuals from modern cyber threats.
+</p>
+
+<a href="services.html" class="btn">Explore Services</a>
+
+</section>
+
+<section class="services fade-in">
+
+<h2>Our Services</h2>
+
+<div class="service-container">
+
+<div class="service-card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/3064/3064197.png">
+
+<h3>Cybersecurity Assessment</h3>
+
+<p>
+Identify vulnerabilities in your systems and networks
+with our professional security assessments.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/2092/2092663.png">
+
+<h3>Network Protection</h3>
+
+<p>
+Secure your infrastructure and prevent unauthorized
+access using advanced monitoring and protection tools.
+</p>
+
+</div>
+
+<div class="service-card">
+
+<img src="https://cdn-icons-png.flaticon.com/512/8631/8631502.png">
+
+<h3>Security Training</h3>
+
+<p>
+Educate your employees to detect phishing attacks,
+malware threats, and other cybersecurity risks.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="about fade-in">
+
+<h2>Why Choose CyberGuard?</h2>
+
+<p>
+CyberGuard focuses on delivering reliable cybersecurity solutions
+for modern businesses. Our mission is to provide strong digital
+protection, proactive threat monitoring, and expert guidance
+to keep your data and systems safe from cyber threats.
+</p>
+
+</section>
+
+<footer>
+
+<p>© 2026 CyberGuard. All Rights Reserved.</p>
+
+</footer>
+
+</body>
+</html>

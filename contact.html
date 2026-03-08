@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - CyberGuard Services</title>
+    <!-- Bootstrap 5 CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        :root { --primary-blue: #0d47a1; --dark-bg: #0a0a0a; }
+        .navbar-brand { font-weight: 700; font-size: 1.5rem; }
+        
+        /* WHITE FORM FIELDS - CORRECTED */
+        .form-control, .form-control-lg, textarea.form-control {
+            background-color: #ffffff !important;
+            color: #212529 !important;
+            border: 2px solid #0d47a1 !important;
+        }
+        
+        .form-control::placeholder {
+            color: #6c757d !important;
+            opacity: 1;
+        }
+        
+        .form-control:focus {
+            background-color: #ffffff !important;
+            color: #212529 !important;
+            border-color: #0d47a1 !important;
+            box-shadow: 0 0 0 0.25rem rgba(13, 71, 161, 0.25) !important;
+        }
+        
+        .input-group-text {
+            background-color: #0d47a1 !important;
+            color: white !important;
+            border: 2px solid #0d47a1 !important;
+            font-weight: 500;
+        }
+        
+        /* Validation Styles */
+        .is-invalid {
+            border-color: #dc3545 !important;
+            box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25) !important;
+            background-color: #fff5f5 !important;
+        }
+        
+        textarea.form-control {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .card {
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-dark text-light">
+    <!-- Header: Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand text-primary" href="index.html">
+                <i class="bi bi-shield-check me-2"></i>CyberGuard
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h1 class="display-5 fw-bold text-primary mb-4">Get Free Security Assessment</h1>
+                    <p class="lead text-white-50">Complete the form below and our experts will contact you within 24 hours</p>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8 col-xl-6">
+                    <div class="card bg-dark border-0 shadow-lg">
+                        <div class="card-body p-5">
+                            <!-- Contact Form with WHITE FIELDS -->
+                            <form id="contactForm" onsubmit="return validateContactForm()">
+                                <!-- 1. Full Name Field -->
+                                <div class="mb-4">
+                                    <label for="contactName" class="form-label fw-bold text-white fs-5">
+                                        <i class="bi bi-person-fill me-2 text-primary"></i>Full Name <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="text" 
+                                           class="form-control form-control-lg border-primary" 
+                                           id="contactName" 
+                                           name="contactName" 
+                                           placeholder="Enter your full name (e.g. Rahmath B N)"
+                                           required>
+                                    <div class="form-text text-muted">Required field - Minimum 2 characters</div>
+                                </div>
+
+                                <!-- 2. Email Field -->
+                                <div class="mb-4">
+                                    <label for="contactEmail" class="form-label fw-bold text-white fs-5">
+                                        <i class="bi bi-envelope-fill me-2 text-primary"></i>Email Address <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="email" 
+                                           class="form-control form-control-lg border-primary" 
+                                           id="contactEmail" 
+                                           name="contactEmail"
+                                           placeholder="yourname@company.com"
+                                           required>
+                                    <div class="form-text text-muted">We'll never share your email with anyone else</div>
+                                </div>
+
+                                <!-- 3. Company Field -->
+                                <div class="mb-4">
+                                    <label for="contactCompany" class="form-label fw-bold text-white fs-5">
+                                        <i class="bi bi-building me-2 text-primary"></i>Company Name <span class="text-danger">*</span>
+                                    </label>
+                                    <input type="text" 
+                                           class="form-control form-control-lg border-primary" 
+                                           id="contactCompany" 
+                                           name="contactCompany"
+                                           placeholder="Your company/organization name"
+                                           required>
+                                    <div class="form-text text-muted">Required field</div>
+                                </div>
+
+                                <!-- 4. Phone Number Field -->
+                                <div class="mb-4">
+                                    <label for="contactPhone" class="form-label fw-bold text-white fs-5">
+                                        <i class="bi bi-telephone-fill me-2 text-primary"></i>Phone Number <span class="text-danger">*</span>
+                                    </label>
+                                    <div class="input-group">
+                                        <span class="input-group-text">+91</span>
+                                        <input type="tel" 
+                                               class="form-control form-control-lg border-primary" 
+                                               id="contactPhone" 
+                                               name="contactPhone"
+                                               placeholder="98XXX XXXXX"
+                                               pattern="[0-9]{10}"
+                                               title="Please enter 10-digit phone number"
+                                               required>
+                                    </div>
+                                    <div class="form-text text-muted">10-digit mobile number required</div>
+                                </div>
+
+                                <!-- 5. Message Field -->
+                                <div class="mb-4">
+                                    <label for="contactMessage" class="form-label fw-bold text-white fs-5">
+                                        <i class="bi bi-chat-text-fill me-2 text-primary"></i>Your Message
+                                    </label>
+                                    <textarea class="form-control border-primary" 
+                                              id="contactMessage" 
+                                              name="contactMessage"
+                                              rows="5"
+                                              placeholder="Tell us about your cybersecurity needs..."></textarea>
+                                    <div class="form-text text-muted">Optional but recommended</div>
+                                </div>
+
+                                <!-- Privacy Checkbox -->
+                                <div class="mb-4">
+                                    <div class="form-check">
+                                        <input type="checkbox" class="form-check-input" id="privacyCheck" required>
+                                        <label class="form-check-label text-white fs-6" for="privacyCheck">
+                                            I agree to the <a href="#" class="text-primary text-decoration-none fw-bold">Privacy Policy</a> and 
+                                            <a href="#" class="text-primary text-decoration-none fw-bold">Terms of Service</a> <span class="text-danger">*</span>
+                                        </label>
+                                    </div>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <button type="submit" class="btn btn-primary btn-lg w-100 py-3 fw-bold shadow-lg border-0">
+                                    <i class="bi bi-send-fill me-2"></i>Request Free Assessment
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-5 mt-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-primary mb-3"><i class="bi bi-shield-check me-2"></i>CyberGuard</h5>
+                    <p>Leading cybersecurity services protecting enterprises worldwide.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h6 class="text-primary">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="services.html" class="text-light text-decoration-none">Services</a></li>
+                        <li><a href="about.html" class="text-light text-decoration-none">About</a></li>
+                        <li><a href="contact.html" class="text-light text-decoration-none">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h6 class="text-primary">Contact Info</h6>
+                    <p><i class="bi bi-telephone me-2"></i>+91 98765 43210</p>
+                    <p><i class="bi bi-envelope me-2"></i>info@cybergurd.com</p>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2026 CyberGuard Services. All rights reserved. | Thiruvananthapuram, Kerala</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Enhanced Form Validation -->
+    <script>
+        function validateContactForm() {
+            const name = document.getElementById('contactName').value.trim();
+            const email = document.getElementById('contactEmail').value.trim();
+            const company = document.getElementById('contactCompany').value.trim();
+            const phone = document.getElementById('contactPhone').value.trim();
+            const privacy = document.getElementById('privacyCheck').checked;
+            
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            const phoneRegex = /^[0-9]{10}$/;
+            
+            document.querySelectorAll('.is-invalid').forEach(el => el.classList.remove('is-invalid'));
+            
+            let isValid = true;
+            
+            if (name.length < 2) {
+                document.getElementById('contactName').classList.add('is-invalid');
+                isValid = false;
+            }
+            
+            if (!emailRegex.test(email)) {
+                document.getElementById('contactEmail').classList.add('is-invalid');
+                isValid = false;
+            }
+            
+            if (company.length < 2) {
+                document.getElementById('contactCompany').classList.add('is-invalid');
+                isValid = false;
+            }
+            
+            if (!phoneRegex.test(phone)) {
+                document.getElementById('contactPhone').classList.add('is-invalid');
+                isValid = false;
+            }
+            
+            if (!privacy) {
+                alert('Please accept our Privacy Policy and Terms of Service');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                alert('✅ Thank you! Our cybersecurity expert will contact you within 24 hours.\n\n' +
+                      `Name: ${name}\nEmail: ${email}\nCompany: ${company}\nPhone: +91 ${phone}`);
+                document.getElementById('contactForm').reset();
+            } else {
+                alert('⚠️ Please fill all required fields correctly.');
+            }
+            
+            return false;
+        }
+    </script>
+</body>
+</html>
